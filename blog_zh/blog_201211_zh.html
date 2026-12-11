@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A short note on topology, continuity, and mathematical structure.">
+  <title>簡要闡述我對數學的理解 | 藻思錄</title>
+  <link rel="stylesheet" href="../style_blog.css">
+
+  <!-- MathJax configuration: supports LaTeX inline and display mathematics. -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+  <!-- Highlight.js: syntax highlighting for code blocks. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/python.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/sql.min.js"></script>
+  <script defer>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.hljs) {
+        document.querySelectorAll('pre code').forEach(function (block) {
+          hljs.highlightElement(block);
+        });
+      }
+    });
+  </script>
+</head>
+
+<body class="blog-page">
+  <header class="sitebar">
+    <div class="wrap sitebar-inner">
+      <a class="brand" href="blog_index_zh.html">
+        <span class="brand-mark" aria-hidden="true">\(\Pi\)
+        </span>
+        鄭偉航
+      </a>
+      <nav class="nav" aria-label="Article navigation">
+        <a href="blog_index_zh.html">← 條目列表</a>
+        <a href="../blog_en/blog_261211_en.html" lang="en">En</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-layout">
+    <div class="article-kicker">數學</div>
+    <h1>簡要闡述我對數學的理解</h1>
+    <div class="article-meta">鄭偉航 &nbsp; / &nbsp; 2026年12月11日 &nbsp; / &nbsp; 札 261211
+    <br>
+    原稿寫於 2026.12.02, 15:29, UTC+8</div>
+
+    <section class="abstract" aria-label="Abstract">
+      <strong>摘要</strong>
+      <p>數學是人們發明的一套用於描述人們可想像到的任何結構的一個邏輯語言。</p>
+    </section>
+
+    <div class="article-section-label">
+      內文
+    </div>
+
+    <div class="article-body">
+
+      <p>
+        寫這篇文章的起因是因為我注意到，絕大多數的非數學工作者（本人估且算得上半個數學業內人士）對數學的理解與實際有不少的偏差。當然，我並不是要以居高臨下的態度去說教，畢竟術業有專攻，我只是想做一個科普向的分享。順便一提，那些自以為學了數學就自視清高，看不起其他領域的人的行為，我認為是認知低下的表現，我對這種人是嗤之以鼻的。另外，以下內容只是我個人的理解，不是數學業內已達成的共識，每個人都會有自己對數學的理解，以及內容主要是關於數學研究，即所謂的純數學，而不是應用數學。
+      </p>
+
+      <p>
+        先說一下我看到的情況，多數人對於數學的理解來自於高中那些折磨人的數學公式、解題技巧，所以對數學人的一大刻板印象即是我們很會解題，或是心算很快。這一點我認為是因為高中的數學基本都是應用向的，並沒有涉及到任何正式的理論，所以多數人也不會知道數學研究在做甚麼。另一點是大眾認為數學就是很難，但我覺得這是因為學校教育體系的問題，如果能夠系統性地教學，為學生建立全面性理解，事實上數學並不是那麼難理解。
+      </p>
+
+      <p>
+        我想引用 Poincaré 的一句話：「數學是給不同事物取相同名字的藝術」
+        
+        <blockquote>
+          La mathématique est l'art de donner le même nom à des choses différentes.
+        </blockquote>
+        
+        即是，數學是一個嘗試用同一套方法，去研究不同的東西的學問。對於一些看似是不同的對象，我們嘗試去分析它們的共同點，然後建立對這個共同點的研究和描述，最後這兩個對象在共同點的描述下是同一個東西。以下我會給出例子作說明。
+      </p>
+
+      <p>
+        我以函數作為例子說明。例如 $x^2$ 和 $x^3$，它們第一眼看上去顯然不是同一個東西，但我們留意到兩者都是未知數的一個整數次方，那我們就可以一般地把它們寫成 $x^n$ 的形式，其中 $n$ 是整數，然後我們就可以直接研究 $x^n$。一般來說，多數人會了解到的函數有：冪函數 $x^n$、指數函數 $a^x$、對數函數 $\log_a x$ 和三角函數，以及由這些函數的基本運算所組成的函數。在中學時，我們認為它們是不同的東西，但其實我們可以通過這些函數的共同性質去統一地研究它們。我們發現，這些函數都在一定的區間上沒有缺口，那我們不如就以這個性質去研究它們，這個性質便是「連續性」，我們利用連續性定義出了一類叫「連續函數」的函數，而研究的工具便是「微積分」。現實中，有很多東西都具有連續性，例如温度，今天 12:00 是 20 度，明天 12:00 是 30 度，那 20 度和 30 度中間的任何一個温度，都一定在今天 12:00 和明天 12:00 之間的某個時間點達到。
+      </p>
+
+      <p>
+        以上便是數學研究一個極簡略的例子，我們一步步地，從個別函數研究到一個大的函數類別。
+      </p>
+
+      <p>
+        接下來是對數學本質的討論。我現在對數學本質的理解如果用一句話概括，即是：
+
+        <blockquote>
+          數學是人們發明的一套用於描述人們可想象到的任何結構的一個邏輯語言。
+        </blockquote>
+
+        這聽起來似乎有點抽象，讓我解釋一下。數學的理論體系，其實是在嘗試去找出不同對象之間的共同點，再用抽象化和邏輯化的語言去描述這些共同點，從而不同對象可以被同一套語言（範式）描述。而這裏所說的對象，它們不僅包括現實中存在的對象，也包括一些不存在或未被發現存在的對象，它們甚至可以只是人類想象出來的東西。對象一般來說是一類東西，數學並不經常討論個別的東西，數學家們總喜歡把不同的東西放在一起討論，而討論的方法便是建立這些東西的結構，通過對不同結構的研究，我們可以一般地知道某些對象的性質（長甚麼樣子），所以數學本質是在建立對結構的描述，這些結構包含了我們可以想象到的任何對象。
+      </p>
+
+      <p>
+        一般地，我認為數學是研究這樣的結構：$(S, \mathcal{T})$，其中 $S$ 是一個集合，而 $\mathcal{T}$ 是一個在 $S$ 上作用的映射（的集合）。例如，整數 $\mathbb{Z}$ 和整數的加法 「$+$」構成了一個群 $(\mathbb{Z}, +)$，群是一種代數結構。對於 $(\mathbb{Z}, +)$，有結合律 $$a + (b + c) = (a + b) + c$$ 左單位元素存在 $$\text{存在 } 0 \in \mathbb{Z}, \text{ 使得對任何 } a \in \mathbb{Z}, 0 + a = a$$ 以及每個 $\mathbb{Z}$ 中的元素都有左逆元素 $$\text{對所有 } a \in \mathbb{Z}, \text{都存在一個} b \in \mathbb{Z}, \text{滿足} a + b = 0$$ 這裏，「$+$」實際上是一個作用到整數 $\mathbb{Z}$ 上的映射。
+      </p>
+
+      <p>
+        這些 $(S, \mathcal{T})$，例如群、環、拓撲空間，事實上都是從一些基礎的數學對象抽象化而來的，以便我們可以更一般化地去描述和研究這些基礎的數學對象。然後，數學家們研究出了這些結構之間的共同點，再進一步地抽象化出新的結構，去描述這些看似不同的結構，這就是數學在做的事情。
+      </p>
+
+    </div>
+
+    <div class="article-end">
+      完
+    </div>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 藻思錄—鄭偉航</span>
+    <a href="blog_index_zh.html">← 條目列表</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A short note on topology, continuity, and mathematical structure.">
+  <title>Some Thoughts about Riemann Hypothesis being solved by Claude | Journal</title>
+  <link rel="stylesheet" href="../style_blog.css">
+
+  <!-- MathJax configuration: supports LaTeX inline and display mathematics. -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+  <!-- Highlight.js: syntax highlighting for code blocks. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/python.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/sql.min.js"></script>
+  <script defer>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.hljs) {
+        document.querySelectorAll('pre code').forEach(function (block) {
+          hljs.highlightElement(block);
+        });
+      }
+    });
+  </script>
+</head>
+
+<body class="blog-page">
+  <header class="sitebar">
+    <div class="wrap sitebar-inner">
+      <a class="brand" href="blog_index_en.html">
+        <span class="brand-mark" aria-hidden="true">\(\Pi\)
+        </span>
+        ZHENG WAI HONG
+      </a>
+      <nav class="nav" aria-label="Article navigation">
+        <a href="blog_index_en.html">← BACK TO ENTRIES</a>
+        <a href="../blog_zh/blog_201211_zh.html" lang="zh-Hant">中</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-layout">
+    <div class="article-kicker">Mathematics & Artificial Intelligence</div>
+    <h1>A Brief Discussion on My Understanding of Mathematics</h1>
+    <div class="article-meta">Zheng Wai Hong &nbsp; / &nbsp; 11 December 2026 &nbsp; / &nbsp; NOTE 261211
+    <br>
+    Initially written at 2026.12.02, 15:29, UTC+8</div>
+
+    <section class="abstract" aria-label="Abstract">
+      <strong>ABSTRACT</strong>
+      <p>Mathematics is a logical language invented by people to describe any structure that people can imagine.</p>
+    </section>
+
+    <div class="article-section-label">
+      MAIN BODY
+    </div>
+
+    <div class="article-body">
+        
+      <p>
+        The reason I am writing this article is that I have noticed a significant discrepancy between how most non-mathematical people perceive mathematics and what it is actually like.(I am barely an insider)
+      </p>
+
+      <p>
+        Let me first describe what I have seen. Most people have an understanding of math from the exhaustive formulas and techniques in high school, so a main stereotype in math-guys is that we are very good at solving problems, or that we can do mental math very quickly. I think it is because the math in high school is primarily application-oriented, without touching upon any formal mathematical theories, and so most people would not know what math is about. Another stereotype is the common belief that mathematics is very difficult, but I think this is because of the way it is taught. If math could be taught systematically in order to establish a holistic understanding, then math would not be so difficult.
+      </p>
+
+      <p>
+        I would like to quote a sentence from Poincaré: 
+        
+        <blockquote>
+          "mathématique est l'art de donner le même nom à des choses différentes"
+        </blockquote>
+        
+        which means "Mathematics is the art of giving the same name to different things." From my understanding, math us a discipline that studies different objects using the same approach. For some objects that look different, we try to analyze their commonalities, then develop a study and description of these shared features, and ultimately the obejcts are revealed to be the same thing under this description. I will provide examples below to illustrate.
+      </p>
+
+      <p>
+        I would like to take the functions as an example. For functions $x^2$ and $x^3$ , they are obviously not the same thing at first glance, but we noticed that they are both in the form of an integer power of an unknown, so we can generally write them in the form of $x^n$ where $n$ is an integer and study this $x^n$ directly. The functions that most people are familiar with include: power functions $x^n$ , exponential functions $a^x$, logarithmic functions $\log_a x$, trigonometric functions, and those formed through basic operations on these functions. In high school, we considered them to be distinct entities; however, we can actually study them in a unified manner by examining the properties they share. 
+      </p>
+
+      <p>
+        We observe that these functions have no gaps over certain intervals; let us therefore use this property to study them. This feature is now known as "continuity", and we define this kind of functions as "continuous functions", and the tool used to study it is "calculus". In reality, many things possess continuity — for example, temperature. If the temperature is 20°C at 12:00 today and 30°C at 12:00 tomorrow, then any temperature between 20°C and 30°C must be reached at some point in time between 12:00 today and 12:00 tomorrow.
+      </p>
+
+      <p>
+        The above is a very simplified example of mathematical research: we proceeded step by step, moving from the study of individual functions to a broad class of functions.
+      </p>
+
+      <p>
+        Next is a discussion on the nature of math. My current understanding on the nature of math is that: 
+
+        <blockquote>
+          Mathematics is a logical language invented by people to describe any structure that people can imagine
+        </blockquote>
+
+        It sounds abstract, but let me give an explanation. The whole system of math theories is to figure out the commonalities of different objects, and then describe the commonalities by abstract and logical language so that different objects can be described in the same way (paradigm). 
+      </p>
+
+      <p>
+        The objects mentioned here include not only those that exist in reality, but also those that do not exist or whose existence has not yet been established. Mathematics does not often discuss individual object; mathematicians prefer to group different things together for discussion, and the way to discuss is establishing the structure of these objects. By studying different structures, we can generally know the properties of some objects (how they look like). Thus, the nature of math is to build the description of structures that encompass any objects we can imagine.
+      </p>
+
+      <p>
+        Basically, I think math is studying the structure of the form $(S, \mathcal{T})$ , where $S$ is a set and $\mathcal{T}$ is (a set of) the mapping operating on $S$. For instance, the integers $\mathbb{Z}$ and the addition of integers "$+$" form a group $(\mathbb{Z}, +)$, where group is an algebraic structure. For $(\mathbb{Z}, +)$ , we have the law of associativity
+        $$a + (b + c) = (a+b)+c$$
+        the left identity element exists
+        $$\text{there exists } 0 \in \mathbb{Z}, \text{ such that for all } a \in \mathbb{Z}, 0 + a = a$$
+        and every element in $\mathbb{Z}$ has an left inverse
+        $$\text{for all } a \in \mathbb{Z}, \text{ there exists } b \in \mathbb{Z}, a + b = 0$$
+        Here, "$+$" is actually a mapping on $\mathbb{Z}$ . 
+      </p>
+
+      <p>
+        These $(S, \mathcal{T})$ , such as groups, rings, and topological spaces, are, in fact, all abstractions derived from certain fundamental mathematical objects. Mathematicians then identify commonalities among these structures and further abstract them into new structures so as to describe these structures that look distinct — this is precisely what mathematics does.
+      </p>
+
+    </div>
+
+    <div class="article-end">
+      END OF THIS NOTE
+    </div>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© PERSONAL JOURNAL of ZHENG WAI HONG</span>
+    <a href="blog_index_en.html">← BACK TO ENTRIES</a>
+  </footer>
+</body>
+</html>
