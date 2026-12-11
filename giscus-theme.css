@@ -1,0 +1,369 @@
+/* =========================================================
+   giscus theme - "Journal" (light only)
+   Site : https://zhengwaihongben.github.io
+   File : giscus-theme.css  (repo root; served at
+          https://zhengwaihongben.github.io/giscus-theme.css)
+
+   Used as data-theme="https://zhengwaihongben.github.io/giscus-theme.css"
+
+   Palette is taken from style_blog.css so the comment widget sits
+   on the same paper as the articles:
+     paper  #fbf8ed      ink     #1a1a1a     muted  #73736d
+     oxblood #7a2028     blue    #284d72     rule   #d8d8c8
+     card   #fffefa      inset   #f1f0e9
+
+   Notes
+   - giscus loads this file into its iframe and applies it to <main>.
+     Only the CSS custom properties in the giscus docs are dependable,
+     so the palette is expressed through those first and patched with
+     a small number of class hooks afterwards.
+   - .gsc-* classes are not a public API and may change without notice.
+     Only the documented set is used; the few extra hooks are marked
+     "unofficial" in comments below.
+   - No @import (not allowed), no external assets, and no dark-scheme
+     block: this site is light-only by design.
+   ========================================================= */
+
+main {
+  color-scheme: light;
+
+  /* Local font stacks. The iframe is a different origin, so the
+     site's webfonts are not guaranteed here; these degrade to
+     system serif / sans / mono that still suit the journal. */
+  --jg-serif: Georgia, "Iowan Old Style", "Times New Roman", "Noto Serif TC",
+              "Songti TC", "Source Han Serif TC", serif;
+  --jg-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+             Arial, "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --jg-mono: ui-monospace, "SFMono-Regular", "SF Mono", Consolas,
+             "Liberation Mono", "Noto Sans Mono", monospace;
+
+  /* ---- canvas: paper, never white ---- */
+  --color-canvas-default: #fbf8ed;
+  --color-canvas-overlay: #fffefa;
+  --color-canvas-inset: #f1f0e9;
+  --color-canvas-subtle: #f4f2e7;
+
+  /* ---- text ---- */
+  --color-fg-default: #1a1a1a;
+  --color-fg-muted: #6b6b64;
+  --color-fg-subtle: #8a897f;
+
+  /* ---- accent: oxblood, spent sparingly ---- */
+  --color-accent-fg: #7a2028;
+  --color-accent-emphasis: #641a21;
+  --color-accent-muted: rgba(122, 32, 40, .35);
+  --color-accent-subtle: #f6ece9;
+
+  /* ---- borders: hairlines do the structural work ---- */
+  --color-border-default: #d8d8c8;
+  --color-border-muted: #e4e2d6;
+  --color-neutral-muted: rgba(26, 26, 26, .07);
+
+  /* ---- default buttons: flat paper chips, no elevation ---- */
+  --color-btn-text: #1a1a1a;
+  --color-btn-bg: #fffefa;
+  --color-btn-border: #d8d8c8;
+  --color-btn-shadow: 0 0 transparent;
+  --color-btn-inset-shadow: 0 0 transparent;
+  --color-btn-hover-bg: #f2efe2;
+  --color-btn-hover-border: #c3c1ad;
+  --color-btn-active-bg: #ebe8da;
+  --color-btn-active-border: #b5b3a0;
+  --color-btn-selected-bg: #ebe8da;
+
+  /* ---- primary button: the one loud note in the widget ---- */
+  --color-btn-primary-text: #fbf8ed;
+  --color-btn-primary-bg: #7a2028;
+  --color-btn-primary-border: #6b1a22;
+  --color-btn-primary-shadow: 0 0 transparent;
+  --color-btn-primary-inset-shadow: 0 0 transparent;
+  --color-btn-primary-hover-bg: #641a21;
+  --color-btn-primary-hover-border: #571418;
+  --color-btn-primary-selected-bg: #571418;
+  --color-btn-primary-selected-shadow: 0 0 transparent;
+  --color-btn-primary-disabled-text: rgba(251, 248, 237, .78);
+  --color-btn-primary-disabled-bg: #a98f91;
+  --color-btn-primary-disabled-border: #a98f91;
+
+  /* ---- reactions: same paper family, slightly warmer on hover ---- */
+  --color-social-reaction-bg-hover: #f0ede0;
+  --color-social-reaction-bg-reacted-hover: #f3e9e7;
+  --color-scale-gray-1: #f1f0e9;
+  --color-scale-gray-7: #b9b7a8;
+  --color-scale-blue-1: #e9edf2;
+  --color-scale-blue-8: #1e3c58;
+
+  /* ---- misc chrome ---- */
+  --color-action-list-item-default-hover-bg: #f2efe2;
+  --color-segmented-control-bg: #f1f0e9;
+  --color-segmented-control-button-bg: #fffefa;
+  --color-segmented-control-button-selected-border: #d8d8c8;
+  --color-primer-shadow-inset: none;
+
+  /* ---- status: muted, printerly, never neon ---- */
+  --color-success-fg: #416b3f;
+  --color-attention-fg: #86661d;
+  --color-attention-muted: rgba(134, 102, 29, .32);
+  --color-attention-subtle: #f7f0dc;
+  --color-danger-fg: #8c2b26;
+  --color-danger-muted: rgba(140, 43, 38, .30);
+  --color-danger-subtle: #f8eceb;
+
+  /* ---- syntax highlighting (30 primer variables) ---- */
+  --color-prettylights-syntax-comment: #8a897f;
+  --color-prettylights-syntax-constant: #8a5a2b;
+  --color-prettylights-syntax-entity: #6b4a7a;
+  --color-prettylights-syntax-storage-modifier-import: #284d72;
+  --color-prettylights-syntax-entity-tag: #4a6b3f;
+  --color-prettylights-syntax-keyword: #7a2028;
+  --color-prettylights-syntax-string: #4a6b3f;
+  --color-prettylights-syntax-variable: #1a1a1a;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #8c2b26;
+  --color-prettylights-syntax-invalid-illegal-text: #fbf8ed;
+  --color-prettylights-syntax-invalid-illegal-bg: #8c2b26;
+  --color-prettylights-syntax-carriage-return-text: #fbf8ed;
+  --color-prettylights-syntax-carriage-return-bg: #86661d;
+  --color-prettylights-syntax-string-regexp: #4a6b3f;
+  --color-prettylights-syntax-markup-list: #8a5a2b;
+  --color-prettylights-syntax-markup-heading: #7a2028;
+  --color-prettylights-syntax-markup-italic: #1a1a1a;
+  --color-prettylights-syntax-markup-bold: #1a1a1a;
+  --color-prettylights-syntax-markup-deleted-text: #8c2b26;
+  --color-prettylights-syntax-markup-deleted-bg: #f8eceb;
+  --color-prettylights-syntax-markup-inserted-text: #3f6b42;
+  --color-prettylights-syntax-markup-inserted-bg: #eef2ea;
+  --color-prettylights-syntax-markup-changed-text: #86661d;
+  --color-prettylights-syntax-markup-changed-bg: #f7f0dc;
+  --color-prettylights-syntax-markup-ignored-text: #8a897f;
+  --color-prettylights-syntax-markup-ignored-bg: #f1f0e9;
+  --color-prettylights-syntax-meta-diff-range: #6b6b64;
+  --color-prettylights-syntax-brackethighlighter-angle: #8a897f;
+  --color-prettylights-syntax-sublimelinter-gutter-mark: #b9b7a8;
+  --color-prettylights-syntax-constant-other-reference-link: #6b4a7a;
+
+  /* ---- base ---- */
+  background-color: var(--color-canvas-default);
+  color: var(--color-fg-default);
+  font-family: var(--jg-serif);
+  font-size: 15px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Comment text is prose, so it stays serif; UI chrome (buttons,
+   inputs, selects) goes sans so it never imitates the article. */
+main button,
+main input,
+main select,
+main optgroup,
+main option,
+main [role="button"] {
+  font-family: var(--jg-sans);
+  letter-spacing: .005em;
+}
+
+main textarea {
+  font-family: var(--jg-serif);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+main a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+
+main ::selection {
+  background: rgba(122, 32, 40, .14);
+}
+
+/* =========================================================
+   Documented .gsc- hooks
+   ========================================================= */
+
+main .gsc-comments {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+main .gsc-header {
+  margin: 0 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+main .gsc-timeline {
+  margin: 0;
+  padding: 0;
+  border-top: 0;
+}
+
+main .gsc-homepage-bg {
+  background-color: var(--color-canvas-default);
+}
+
+/* Reactions were the loudest element in the widget: a large centred
+   "0 reactions". The count is dropped, the buttons are left-aligned
+   and kept small, so the row reads as a footnote rather than a badge. */
+main .gsc-reactions {
+  margin: 0;
+  padding: 0 0 12px;
+  justify-content: flex-start;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  font-size: .8rem;
+}
+
+main .gsc-reactions-count {
+  display: none;
+}
+
+/* =========================================================
+   Unofficial hooks - convenient today, not guaranteed by giscus.
+   If a future giscus release drops one of these, the widget simply
+   falls back to the Primer variables above.
+   ========================================================= */
+
+main .gsc-comment-box {
+  margin: 0 0 22px;
+  border: 1px solid var(--color-border-default);
+  border-radius: 0;
+  background-color: var(--color-canvas-overlay);
+  box-shadow: none;
+}
+
+main .gsc-comment-box-tabs {
+  border-bottom: 1px solid var(--color-border-default);
+  background: transparent;
+}
+
+main .gsc-comment-box-tabs button {
+  border-radius: 0;
+  color: var(--color-fg-muted);
+  font-family: var(--jg-mono);
+  font-size: .68rem;
+  font-weight: 400;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+main .gsc-comment-box-tabs button[aria-selected="true"] {
+  color: var(--color-fg-default);
+}
+
+main .gsc-comment-box-textarea {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--color-fg-default);
+  resize: vertical;
+  min-height: 96px;
+}
+
+main .gsc-comment-box-textarea:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--color-accent-fg);
+}
+
+main .gsc-comment {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-border-muted);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+main .gsc-replies {
+  margin: 0;
+  padding-left: 14px;
+  border-left: 1px solid var(--color-border-muted);
+  border-radius: 0;
+  background: transparent;
+}
+
+main .gsc-reply-box {
+  margin-top: 12px;
+  border: 1px solid var(--color-border-default);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+main .gsc-reactions-button {
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+/* Counts and labels: the site's quiet mono small-caps, nothing louder. */
+main .gsc-comments-count {
+  color: var(--color-fg-muted);
+  font-family: var(--jg-mono);
+  font-size: .68rem;
+  font-weight: 400;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   Loading states
+   giscus ships coloured GitHub spinner gifs as background images on
+   these two hooks. They are removed and replaced by a single
+   breathing hairline, which matches the rules used elsewhere here.
+   ========================================================= */
+
+main .pagination-loader-container {
+  min-height: 1px;
+  border-top: 1px solid var(--color-border-default);
+  background-image: none;
+  background-size: 0 0;
+  animation: jg-breathe 1.8s ease-in-out infinite;
+}
+
+main .gsc-loading-image {
+  width: 100%;
+  min-height: 1px;
+  height: 1px;
+  border-top: 1px solid var(--color-border-default);
+  background-image: none;
+  background-size: 0 0;
+  animation: jg-breathe 1.8s ease-in-out infinite;
+}
+
+main .gsc-loading-image img {
+  display: none;
+}
+
+@keyframes jg-breathe {
+  0%, 100% { opacity: .25; }
+  50% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main .pagination-loader-container,
+  main .gsc-loading-image {
+    animation: none;
+    opacity: .6;
+  }
+}
+
+/* Narrow phones: the iframe is already tight, so only the spacings
+   that would pinch the text column are reduced. No fixed widths. */
+@media (max-width: 560px) {
+  main {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  main .gsc-comment-box {
+    margin-bottom: 18px;
+  }
+
+  main .gsc-replies {
+    padding-left: 10px;
+  }
+}
