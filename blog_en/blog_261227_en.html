@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A short note on topology, continuity, and mathematical structure.">
+  <title>Mathematicians you may not know, but who are actually very important | Journal</title>
+  <link rel="stylesheet" href="../style_blog.css">
+
+  <!-- MathJax configuration: supports LaTeX inline and display mathematics. -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+  <!-- Highlight.js: syntax highlighting for code blocks. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/python.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/sql.min.js"></script>
+  <script defer>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.hljs) {
+        document.querySelectorAll('pre code').forEach(function (block) {
+          hljs.highlightElement(block);
+        });
+      }
+    });
+  </script>
+</head>
+
+<body class="blog-page">
+  <header class="sitebar">
+    <div class="wrap sitebar-inner">
+      <a class="brand" href="blog_index_en.html">
+        <span class="brand-mark" aria-hidden="true">\(\Pi\)
+        </span>
+        ZHENG WAI HONG
+      </a>
+      <nav class="nav" aria-label="Article navigation">
+        <a href="blog_index_en.html">← BACK TO ENTRIES</a>
+        <a href="../blog_zh/blog_261227_zh.html" lang="zh-Hant">中</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-layout">
+    <div class="article-kicker">Mathematics</div>
+    <h1>Mathematicians you may not know, but who are actually very important</h1>
+    <div class="article-meta">Zheng Wai Hong &nbsp; / &nbsp; 27 December 2026 &nbsp; / &nbsp; NOTE 261227
+    <br>
+    Written at 2026.12.26, 11:10, UTC+8</div>
+
+    <section class="abstract" aria-label="Abstract">
+      <strong>ABSTRACT</strong>
+      <p>Bernhard Riemann, Henri Poincaré, Georg Cantor, Évariste Galois, Niels Abel</p>
+    </section>
+
+    <div class="article-section-label">
+      MAIN BODY
+    </div>
+
+      <p>
+        If you ask a normal passerby which mathematicians you have heard of, you may possibly get: Gauss, Euler, Euclid, Archimedes, Newton, Pythagoras, Terence Tao... But they are just a small part of the whole history of mathematics. Now, I would like to introduce some important mathematicians that you might have never heard of.
+      </p>
+
+      <h3>1. Bernhard Riemann</h3>
+
+      <p>
+        1826.09.17 - 1866.07.20. A German mathematician who has made great contributions to Geometry, Analysis, and Number Theory. Riemann showed his outstanding mathematical talent in childhood, such as calculation. However, he had frail health, which stayed with him throughout his life. He studied mathematics at the University of Göttingen in 1846–47 and 1849–51 and at the University of Berlin (now the Humboldt University of Berlin) in 1847–49. But he initially studied theology at the University of Göttingen, and turned to mathematics after Gauss recommended it. Gauss and Eisenstein are two of Riemann's advisors in mathematics.
+      </p>
+
+      
+      <figure>
+        <img
+          src="../photos_blog/261227/Bernhard Riemann.jpg"
+          alt="Riemann"
+          style="display: block; width: 33%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 1. Bernhard Riemann
+        </figcaption>
+      </figure>
+
+      <p>
+        In Geometry, his work, which is now known as "Riemannian Geometry", broke the inherent perception that space is flat and straight. When Gauss was studying surfaces, he noticed that the space itself could be curved, and this property could be learned without seeing the surface from the outside. In the language of Riemannian Geometry, we use "manifold" to describe the space, and "metric" to define a distance on the space. The most famous result of Riemannian Geometry is that it provides all language required for concepts in General Relativity.
+      </p>
+
+      <p>
+        In Analysis, Riemann gave a precise definition of integral by Riemann Sum, laying the foundation of Analysis, which states that:
+      </p>
+      
+      <div class="math-block definition">
+        <span class="math-label">The Definition of Integral</span>
+        $S \in \mathbb{R}$ is the integral of function $f(x)$ on $[a, b]$ if $\forall \varepsilon >0, \exists \delta > 0$ such that for any partition $x_i$ of $[a,b]$, when the largest sub-interval is shorter than $\delta$, we have
+        $$\left| \sum_{i=0}^{n-1} f(t_i) (x_{i+1} - x_i) - S\right| < \varepsilon$$
+        and denoted by
+        $S = \int_a^b f(x)\,dx$ .
+      </div>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Riemann sum.jpeg"
+          alt="Riemann"
+          style="display: block; width: 70%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 2. Riemann Sum
+        </figcaption>
+      </figure>
+
+      <p>
+        Meanwhile, Riemann is considered one of the founding figures of Complex Analysis. The introduction of "Cauchy-Riemann Equation", "Riemann Surface", and "Riemann Mapping Theorem" completed Complex Analysis. 
+      </p>
+
+      <p>
+        In Number Theory, Riemann pioneered Analytic Number Theory, which introduced Complex functions to study Number Theory. The most significant aspect of this is the Riemann Hypothesis (Now it is Riemann-Claude-Alpöge Theorem), which connects the zeros of the Zeta function and the distribution of prime numbers.
+      </p>
+
+      <p>
+        Unfortunately, while on his way to Italy, Riemann passed away in Selasca in 1866, at the age of only 39.
+      </p>
+
+      <h3>2. Henri Poincaré</h3>
+
+      <p>
+        1854.04.29 - 1912.07.17 . A French mathematician who was called "The Last Universalist" in mathematics, and "the Gauss of modern mathematics". Poincaré has great contributions to Topology, Differential Equations, Number Theory, and Mathematical Physics. He studied mathematics at École Polytechnique from 1873 to 1875, and mining engineering at the École des Mines from 1875 to 1878. At the same time, he was preparing in his Doctorate in mathematics under the supervision of Charles Hermite, and graduated from the University of Paris in 1879.
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Henri Poincare.jpg"
+          alt="Poincaré"
+          style="display: block; width: 40%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 3. Henri Poincaré
+        </figcaption>
+      </figure>
+
+      <p>
+        One of Poincaré's most profound influences on modern mathematics was the founding of Algebraic Topology, which is a study of describing topological spaces by algebraic languages. The basic idea is to associate each type of topological space with an algebraic object(algebraic invariant), and the topological equivalence of the spaces is directly equivalent to the equality of the respective algebraic invariant. The most famous problem in this area is "Poincaré conjecture", completely proved by Russian Mathematician Grigori Perelman in 2002, which states that
+
+      <div class="math-block theorem">
+        <span class="math-label">Poincaré conjecture</span>
+        Every three-dimensional topological manifold which is closed, connected, and has trivial fundamental group is homeomorphic to the three-dimensional sphere.
+      </div>
+
+        It means Topologists regard any closed three-dimensional space with no holes and a finite size as equivalent to a ball.
+      </p>
+
+            <figure>
+        <img
+          src="../photos_blog/261227/Perelman.jpg"
+          alt="Perelman"
+          style="display: block; width: 45%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 4. Grigori Perelman
+        </figcaption>
+      </figure>
+      
+      <p>
+        In terms of Differential Equations and Dynamical System, Poincaré developed a new qualitative theory, such as studying the whole stability and sensitivity to the initial condition instead of solving the precise solutions. He studied the solutions geometrically by phase space, where he successfully classified the singularities in two-dimensional phase space.
+      </p>
+
+      <p>
+        Moreover, Poincaré's works on Number Theory and Algebraic Geometry directly founded the study on Arithmetic Geometry.
+      </p>
+
+      <p>
+        Poincaré passed away from an embolism on 17 July 1912, in Paris. He was 58 years of age. 
+      </p>
+
+      <h3>3. Georg Cantor</h3>
+
+      <p>
+        1845.03.01 - 1918.01.06 . A German Mathematician, born in Russia, who founded modern Set Theory and his work in set theory resolved fundamental flaws in mathematics. Cantor was born in Saint Petersburg, Russian Empire, and stayed there until the age of eleven, then moving to Frankfurt, Germany. In 1862, Cantor entered the Swiss Federal Polytechnic in Zurich, and then transferred to the University of Berlin, attending lectures by Leopold Kronecker, Karl Weierstrass and Ernst Kummer. 
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Georg Cantor.jpg"
+          alt="Cantor"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 5. Georg Cantor
+        </figcaption>
+      </figure>
+
+      <p>
+        The foremost work of Cantor is his study of set theory. Before his work, The math community was unable to discuss infinite sets. Cantor proposed a revolutionary idea: we say two sets have the same size if there exists a strict one-to-one correspondence between the elements of the sets.
+
+        <div class="math-block definition">
+          <span class="math-label">Equicardinality</span>
+          Sets $A$ and $B$ are equicardinal if there exists a bijection $f: A \to B$ , denoted by $|A| = |B|$ .
+        </div>
+
+        He then proved, based on this idea, that real numbers are more than integers, although they are both infinite, and developed a complete system of Set Theory, which plays the role of a foundational theory in modern mathematics, in the sense that it can interpret all mathematical objects. 
+      </p>
+
+      <p>
+        Furthermore, Cantor's Set Theory was not yet perfect. He noticed some problems such as "the set of all set", which then became Russell's paradox and led to The Three Crises in Mathematics. This compelled mathematicians to establish a rigorous axiomatic system for set theory, thereby giving rise to modern axiomatic set theory.
+      </p>
+
+      <p>
+        One more famous thing about Cantor is "Continuum hypothesis", which states that
+
+        <div class="math-block theorem">
+          <span class="math-label">Continuum Hypothesis</span>
+          There is no set whose cardinality is strictly between that of the integers and the real numbers.
+        </div>
+
+        In other words, it means there are not such infinite set that has size of strictly larger than integers, but smaller that real numbers. Paul Cohen proved that this hypothesis cannot be proven true or false under the currently generally accepted foundations of mathematics (Zermelo–Fraenkel set theory with the axiom of choice, ZFC).
+      </p>
+
+      <p>Cantor suffered from mental illness in later years, and passed away on 6 January 1918 due to a heart attack. </p>
+
+
+      <h3>4. Évariste Galois</h3>
+
+      <p>
+        1811.10.25 - 1832.05.31 . A French mathematician who introduced the concept of "group" and, based on this, gave the solvability of polynomial equations, which are now known as Group Theory and Galois Theory.
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Galois.jpg"
+          alt="Galois"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 6. Évariste Galois
+        </figcaption>
+      </figure>
+    
+      <p>
+        Galois entered the École Normale (then known as l'École préparatoire) to study mathematics. Meanwhile, Galois began his research in the polynomial equations, and he submitted two papers on this topic to the Academy of Sciences. Cauchy refereed these papers, but refused to accept them for publication for reasons that still remain unclear. During this time, he published some papers, which laid the foundations for Galois theory and first articulated the concept of finite fields.
+      </p>
+
+      <p>
+        In Algebra, although many mathematicians had studied the concept known as "group" nowadays, Galois was the first one to use the word group in a sense close to the technical sense that is understood today. His works also led to the concept of normal subgroups, finite fields. Most importantly, he noticed the connection between the analytic solutions of the polynomial equations and the groups about the roots (in detail, the permutation group of the roots). The question was that
+
+        <div class="math-block definition">
+          <span class="math-label">The Analytic Solutions of Polynomial Equations</span>
+          For polynomial equations of degree greater than or equals to $5$, 
+          $$a_n x^n + a_{n-1} x^{n-1} + \ldots + a_1 x + a_0 = 0 \quad , n \geq 5$$
+          whether the analytic solutions exist, or in other words, whether the roots can be expressed by a formula involving only integers, $n$-th roots, and the basic arithmetic operations. 
+        </div>
+
+        At the time that Galois initially published his results, his theory was obscure and difficult to understand. After he died, his work was understood by Joseph Liouville, Joseph Alfred Serret and Camille Jordan, and gradually became known to the community.
+      </p>
+
+      <p>
+        Galois was a Republican. He was passionate about participating in political protests and was arrested several times. On 1832.05.30, Galois was talked into a duel for unknown reasons and eventually passed away because of a shot in the abdomen.
+      </p>
+
+      <h3>5. Niels Abel</h3>
+
+      <p>
+        1802.08.05 - 1829.04.06 . A Norwegian mathematician who had pioneering contributions to some fields in mathematics. Abel entered the Royal Frederick University, and he was already the most knowledgeable mathematician in Norway, though just at the age of nineteen.
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Niels Abel.jpg"
+          alt="Abel"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 7. Niels Abel
+        </figcaption>
+      </figure>
+
+      <p>
+        The most famous work of Abel was also the impossibility of solving the general quintic equation in radicals. He proved that by contradiction, which is the first complete proof of the problem.
+      </p>
+
+      <p>
+        Abel is also recognized as one of the founders of the theory of elliptic functions. Before Abel, mathematicians studied the integrals of the form $\int_c^x R(t, P(t)) \,\mathrm{d}t$, where $R$ is a rational function with two parameters, and $P(t)$ is a polynomial of degree $3$ or $4$. This kind of integral came from the problem of calculating the arclength of ellipses. Abel turned his focus from calculating these integrals to studying the inverse functions of the integrals, which are now known as the elliptic functions. Abel found that the elliptic functions are doubly periodic, which are linearly independent under complex numbers.
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/fundamental parallelogram.webp"
+          alt="Fundamental Parallelogram"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          Figure 8. Fundamental Parallelogram of Elliptic Functions
+        </figcaption>
+      </figure>
+
+      <p>
+        Abel had contracted tuberculosis while in Paris during 1826, and eventually passed away on 1829.04.06, at the age of twenty-six.
+      </p>
+
+    <div class="article-body">
+
+      <section class="sources">
+
+        <h2>Sources</h2>
+
+        <ol>
+          <li>
+              <a href="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg/500px-Georg_Friedrich_Bernhard_Riemann.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" target="_blank" rel="noopener noreferrer"> Figure 1. Bernhard Riemann</a>
+          </li>
+          <li>
+            Figure 2. Riemann Sum: Generated by Gemini Nano Banana
+          </li>
+          <li>
+            <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSegXcxTJcnkgLwxY2i_8j6JOBluCeeeMdNw5endw-Pw&s=10" target="_blank" rel="noopener noreferrer"> Figure 3. Henri Poincaré</a>
+          </li>
+          <li>
+            <a href="https://upload.wikimedia.org/wikipedia/commons/4/43/Perelman%2C_Grigori_%281966%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" target="_blank" rel="noopener noreferrer"> Figure 4. Grigori Perelman</a>
+          </li>
+          <li>
+            <a href="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Georg_Cantor_%28Portr%C3%A4t%29.jpg/500px-Georg_Cantor_%28Portr%C3%A4t%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" target="_blank" rel="noopener noreferrer">Figure 5. Georg Cantor</a>
+          </li>
+          <li>
+            <a href="https://zh.wikipedia.org/wiki/File:Evariste_galois.jpg" target="_blank" rel="noopener noreferrer">Figure 6. Évariste Galois</a>
+          </li>
+          <li>
+            <a href="https://en.wikipedia.org/wiki/File:Niels_Henrik_Abel.jpg" target="_blank" rel="noopener noreferrer">Figure 7. Niels Abel</a>
+          </li>
+          <li>
+            Figure 8. Fundamental Parallelogram of Elliptic Functions, generated by Gemini Nano Banana
+          </li>
+        </ol>
+
+      </section>
+
+    </div>
+
+    <div class="article-end">
+      END OF THIS NOTE
+    </div>
+    <section class="article-comments" aria-label="Comments">
+      <h2>Comments</h2>
+      <div class="giscus"></div>
+      <script src="https://giscus.app/client.js"
+              data-repo="zhengwaihongben/zhengwaihongben.github.io"
+              data-repo-id="R_kgDOSQhKVg"
+              data-category="Announcements"
+              data-category-id="DIC_kwDOSQhKVs4DNO-T"
+              data-mapping="pathname"
+              data-strict="0"
+              data-reactions-enabled="1"
+              data-emit-metadata="0"
+              data-input-position="bottom"
+              data-lang="en"
+              data-theme="https://zhengwaihongben.github.io/giscus-theme.css"
+              crossorigin="anonymous"
+              async>
+      </script>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© PERSONAL JOURNAL of ZHENG WAI HONG</span>
+    <a href="blog_index_en.html">← BACK TO ENTRIES</a>
+  </footer>
+</body>
+</html>

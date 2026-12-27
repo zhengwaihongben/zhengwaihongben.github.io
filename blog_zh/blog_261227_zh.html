@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A short note on topology, continuity, and mathematical structure.">
+  <title>你可能不認識，但其實非常重要的數學家 | 藻思錄</title>
+  <link rel="stylesheet" href="../style_blog.css">
+
+  <!-- MathJax configuration: supports LaTeX inline and display mathematics. -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+  <!-- Highlight.js: syntax highlighting for code blocks. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/python.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/sql.min.js"></script>
+  <script defer>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.hljs) {
+        document.querySelectorAll('pre code').forEach(function (block) {
+          hljs.highlightElement(block);
+        });
+      }
+    });
+  </script>
+</head>
+
+<body class="blog-page">
+  <header class="sitebar">
+    <div class="wrap sitebar-inner">
+      <a class="brand" href="blog_index_zh.html">
+        <span class="brand-mark" aria-hidden="true">\(\Pi\)
+        </span>
+        鄭偉航
+      </a>
+      <nav class="nav" aria-label="Article navigation">
+        <a href="blog_index_zh.html">← 條目列表</a>
+        <a href="../blog_en/blog_261227_en.html" lang="en">En</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-layout">
+    <div class="article-kicker">數學</div>
+    <h1>你可能不認識，但其實非常重要的數學家</h1>
+    <div class="article-meta">鄭偉航 &nbsp; / &nbsp; 2026年12月27日 &nbsp; / &nbsp; 札 261227
+    <br>
+    原稿寫於 2026.12.26, 11:10, UTC+8</div>
+
+    <section class="abstract" aria-label="Abstract">
+      <strong>摘要</strong>
+      <p>伯恩哈德·黎曼(Bernhard Riemann)、亨利·龐加萊(Henri Poincaré)、格奧爾格·康托爾(Georg Cantor)、埃瓦里斯特·伽羅瓦(Évariste Galois)、尼爾斯·阿貝爾(Niels Abel)</p>
+    </section>
+
+    <div class="article-section-label">
+      內文
+    </div>
+
+    <div class="article-body">
+
+      <p>
+        如果你問一位普通路人聽過哪些數學家的名字，你得到的答案可能是：高斯(Gauss)、歐拉(Euler)、歐幾里得(Euclid)、阿基米德(Archimedes)、牛頓(Newton)、畢達哥拉斯(Pythagoras)、陶哲軒(Terence Tao)……但他們只是整個數學史的一小部分。現在，我想介紹幾位你可能從未聽過、但其實非常重要的數學家。
+      </p>
+
+      <h3>1. 伯恩哈德·黎曼(Bernhard Riemann)</h3>
+
+      <p>
+        1826.09.17 – 1866.07.20。一位德國數學家，對幾何學、分析學與數論都有重大貢獻。黎曼在童年時期就展現出卓越的數學天賦，例如計算方面。然而他體弱多病，這伴隨了他一生。他於 1846–47 年及 1849–51 年在哥廷根大學學習數學，並於 1847–49 年在柏林大學（現為柏林洪堡大學）學習。但他最初在哥廷根大學學習神學，後來在高斯建議下轉向數學。高斯與艾森斯坦(Eisenstein)是黎曼在數學方面的兩位導師。
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Bernhard Riemann.jpg"
+          alt="黎曼"
+          style="display: block; width: 33%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 1：伯恩哈德·黎曼
+        </figcaption>
+      </figure>
+
+      <p>
+        在幾何學方面，他的工作（現被稱為「黎曼幾何」）打破了空間是平坦且筆直的固有認知。當高斯研究曲面時，他注意到空間本身可以是彎曲的，而且這種性質無須從外部觀察曲面就能理解。在黎曼幾何的語言中，我們用「流形」來描述空間，用「度量」來定義空間上的距離。黎曼幾何最著名的成果，是它為廣義相對論中的概念提供了所需的全部語言。
+      </p>
+
+      <p>
+        在分析學方面，黎曼透過黎曼和給出了積分的精確定義，為分析學奠定了基礎，其表述為：
+      </p>
+      
+      <div class="math-block definition">
+        <span class="math-label">積分的定義</span>
+        若 $\forall \varepsilon >0, \exists \delta > 0$，使得對 $[a,b]$ 的任意分割 $x_i$，當最大的子區間短於 $\delta$ 時，有
+        $$\left| \sum_{i=0}^{n-1} f(t_i) (x_{i+1} - x_i) - S\right| < \varepsilon$$
+        則稱 $S \in \mathbb{R}$ 為函數 $f(x)$ 在 $[a, b]$ 上的積分，並記作
+        $S = \int_a^b f(x)\,dx$ 。
+      </div>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Riemann sum.jpeg"
+          alt="黎曼和"
+          style="display: block; width: 70%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 2：黎曼和
+        </figcaption>
+      </figure>
+
+      <p>
+        同時，黎曼被認為是複分析的奠基人之一。「柯西–黎曼方程」、「黎曼面」與「黎曼映射定理」的引入，使複分析得以完備。
+      </p>
+
+      <p>
+        在數論方面，黎曼開創了解析數論，將複函數引入數論研究。其中最重要的方面是黎曼猜想(Riemann Hypothesis)（現在已成為黎曼–Claude–Alpöge 定理），它將 zeta 函數的零點與素數的分布聯繫起來。
+      </p>
+
+      <p>
+        不幸的是，黎曼在前往義大利的途中，於 1866 年在塞拉斯卡逝世，年僅 39 歲。
+      </p>
+
+      <h3>2. 亨利·龐加萊(Henri Poincaré)</h3>
+
+      <p>
+        1854.04.29 – 1912.07.17。一位法國數學家，被稱為數學界的「最後一位全才」，以及「現代數學的高斯」。龐加萊對拓撲學、微分方程、數論與數學物理都有重大貢獻。他於 1873 至 1875 年在巴黎綜合理工學院學習數學，並於 1875 至 1878 年在巴黎礦業學院學習採礦工程。同時，他在夏爾·埃爾米特(Charles Hermite)的指導下攻讀數學博士學位，並於 1879 年畢業於巴黎大學。
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Henri Poincare.jpg"
+          alt="龐加萊"
+          style="display: block; width: 40%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 3：亨利·龐加萊
+        </figcaption>
+      </figure>
+
+      <p>
+        龐加萊對現代數學最深刻的影響之一，是創立了代數拓撲學；這是一門用代數語言描述拓撲空間的學科。其基本思想是將每一類拓撲空間與一個代數對象（代數不變量）聯繫起來，而空間的拓撲等價直接等價於相應代數不變量的相等。這一領域最著名的問題是「龐加萊猜想」(Poincaré Conjecture)，由俄羅斯數學家格里戈里·佩雷爾曼(Grigori Perelman)於 2002 年完全證明，其內容為：
+
+        <div class="math-block theorem">
+          <span class="math-label">龐加萊猜想</span>
+          每一個封閉、連通且基本群為平凡群的三維拓撲流形，都同胚於三維球面。
+        </div>
+
+        用白話說，拓撲學家將任何封閉、沒有洞且大小有限的三維空間視為等價於一個球。
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Perelman.jpg"
+          alt="佩雷爾曼"
+          style="display: block; width: 45%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 4：格里戈里·佩雷爾曼
+        </figcaption>
+      </figure>
+
+      <p>
+        在微分方程與動力系統方面，龐加萊發展出一套新的定性理論，例如研究整體的穩定性與對初始條件的敏感性，而不是求解精確解。他藉助相空間從幾何角度研究方程的解，並在二維相空間中成功分類了奇點。
+      </p>
+
+      <p>
+        此外，龐加萊在數論與代數幾何方面的工作，直接促成了算術幾何的研究。
+      </p>
+
+      <p>
+        龐加萊於 1912 年 7 月 17 日在巴黎因栓塞逝世，享年 58 歲。
+      </p>
+
+      <h3>3. 格奧爾格·康托爾(Georg Cantor)</h3>
+
+      <p>
+        1845.03.01 – 1918.01.06。一位出生於俄羅斯的德國數學家，創立了現代集合論，他在集合論方面的工作解決了數學中的根本性缺陷。康托爾出生於俄羅斯帝國的聖彼得堡，並在那裡一直待到十一歲，之後遷居德國法蘭克福。1862 年，康托爾進入蘇黎世的瑞士聯邦理工學院，之後轉學到柏林大學，並聽取利奧波德·克羅內克(Leopold Kronecker)、卡爾·魏爾斯特拉斯(Karl Weierstrass)與恩斯特·庫默爾(Ernst Kummer)的講課。
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Georg Cantor.jpg"
+          alt="康托爾"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 5：格奧爾格·康托爾
+        </figcaption>
+      </figure>
+
+      <p>
+        康托爾最重要的貢獻是對集合論的研究。在他之前，數學界無法討論無限集合。康托爾提出了一個革命性的想法：若兩個集合的元素之間存在嚴格的一一對應，我們就說這兩個集合大小相同。
+
+        <div class="math-block definition">
+          <span class="math-label">等勢</span>
+          若存在雙射 $f: A \to B$，則稱集合 $A$ 與 $B$ 等勢，記作 $|A| = |B|$ 。
+        </div>
+
+        然後，他基於這個想法證明了實數比整數「多」，儘管兩者都是無限的；他還發展出一套完整的集合論體系。這套體系在現代數學中扮演基礎理論的角色，因為它能夠解釋所有數學對象。
+      </p>
+
+      <p>
+        此外，康托爾的集合論尚不完善。他注意到一些問題，例如「所有集合的集合」，這後來演變成羅素悖論(Russell's paradox)，並導致了數學中的三次危機。這促使數學家為集合論建立嚴格的公理化體系，從而產生了現代公理化集合論。
+      </p>
+
+      <p>
+        康托爾另一件著名的事情是「連續統假設」(Continuum Hypothesis)，其內容為：
+
+        <div class="math-block theorem">
+          <span class="math-label">連續統假設</span>
+          不存在一個集合，其基數嚴格介於整數的基數與實數的基數之間。
+        </div>
+
+        換句話說，這意味著不存在這樣的無限集合：它的大小嚴格大於整數，但小於實數。保羅·科恩(Paul Cohen)證明了，在目前普遍接受的數學基礎（帶有選擇公理的策梅洛–弗蘭克爾集合論, ZFC）下，無法證明這個假設為真或為假。
+      </p>
+
+      <p>康托爾晚年患有精神疾病，並於 1918 年 1 月 6 日因心臟病發作逝世。</p>
+
+      <h3>4. 埃瓦里斯特·伽羅瓦(Évariste Galois)</h3>
+
+      <p>
+        1811.10.25 – 1832.05.31。一位法國數學家，引入了「群」的概念，並在此基礎上給出了多項式方程的可解性，這些內容現在被稱為群論與伽羅瓦理論(Galois theory)。
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Galois.jpg"
+          alt="伽羅瓦"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 6：埃瓦里斯特·伽羅瓦
+        </figcaption>
+      </figure>
+
+      <p>
+        伽羅瓦進入巴黎高等師範學院學習數學。同時，伽羅瓦開始研究多項式方程，並就這個主題向法國科學院提交了兩篇論文。柯西(Cauchy)審閱了這些論文，但出於至今仍不清楚的原因，拒絕接受它們發表。在此期間，他發表了一些論文，為伽羅瓦理論奠定了基礎，並首次闡明了有限域的概念。
+      </p>
+
+      <p>
+        在代數方面，儘管如今已有許多數學家研究過被稱為「群」的概念，伽羅瓦仍是第一個在接近今日所理解的專業意義上使用「群」一詞的人。他的工作還引出了正規子群與有限域的概念。最重要的是，他注意到了多項式方程的解析解與關於根的群（具體而言，是根的置換群(permutation group)）之間的聯繫。問題是：
+
+        <div class="math-block definition">
+          <span class="math-label">多項式方程的解析解</span>
+          對於次數大於或等於 $5$ 的多項式方程，
+          $$a_n x^n + a_{n-1} x^{n-1} + \ldots + a_1 x + a_0 = 0 \quad , n \geq 5$$
+          解析解是否存在？換句話說，其根是否能由只涉及整數、$n$ 次根與基本算術運算的公式表示？
+        </div>
+
+        在伽羅瓦最初發表其結果時，他的理論晦澀難懂。在他去世後，他的工作被約瑟夫·劉維爾(Joseph Liouville)、約瑟夫-阿爾弗雷德·塞雷(Joseph-Alfred Serret)與卡米爾·若爾當(Camille Jordan)理解，並逐漸為學界所知。
+      </p>
+
+      <p>
+        伽羅瓦是共和派。他熱衷於參與政治抗議，並曾多次被捕。1832.05.30，伽羅瓦因不明原因被說服參加決鬥，最終因腹部中彈而身亡。
+      </p>
+
+      <h3>5. 尼爾斯·阿貝爾(Niels Abel)</h3>
+
+      <p>
+        1802.08.05 – 1829.04.06。一位挪威數學家，對數學中的一些領域作出了開創性貢獻。阿貝爾進入皇家弗雷德里克大學；儘管年僅十九歲，他已是挪威最博學的數學家。
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/Niels Abel.jpg"
+          alt="阿貝爾"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 7：尼爾斯·阿貝爾
+        </figcaption>
+      </figure>
+
+      <p>
+        阿貝爾最著名的工作，同樣是證明一般五次方程不可能用根式求解。他透過反證法證明了這一點，這是該問題的第一個完整證明。
+      </p>
+
+      <p>
+        阿貝爾也被公認為橢圓函數(elliptic functions)理論的創始人之一。在阿貝爾之前，數學家研究形如 $\int_c^x R(t, P(t)) \,\mathrm{d}t$ 的積分，其中 $R$ 是一個帶有兩個參數的有理函數，$P(t)$ 是次數為 $3$ 或 $4$ 的多項式。這類積分源自計算橢圓的弧長的問題。阿貝爾將研究重點從計算這些積分轉向研究這些積分的反函數，也就是現在所稱的橢圓函數。阿貝爾發現橢圓函數是雙週期的，並且在複數上線性獨立。
+      </p>
+
+      <figure>
+        <img
+          src="../photos_blog/261227/fundamental parallelogram.webp"
+          alt="基本平行四邊形"
+          style="display: block; width: 30%; height: auto; margin: 0 auto;"
+        >
+        <figcaption>
+          圖 8：橢圓函數的基本平行四邊形
+        </figcaption>
+      </figure>
+
+      <p>
+        阿貝爾於 1826 年在巴黎期間感染肺結核，並最終於 1829.04.06 逝世，年僅二十六歲。
+      </p>
+
+    </div>
+
+    <div class="article-body">
+
+      <section class="sources">
+
+        <h2>來源</h2>
+
+        <ol>
+          <li>
+              <a href="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg/500px-Georg_Friedrich_Bernhard_Riemann.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" target="_blank" rel="noopener noreferrer">圖 1：伯恩哈德·黎曼</a>
+          </li>
+          <li>
+            圖 2：黎曼和，由 Gemini Nano Banana 生成
+          </li>
+          <li>
+            <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSegXcxTJcnkgLwxY2i_8j6JOBluCeeeMdNw5endw-Pw&s=10" target="_blank" rel="noopener noreferrer">圖 3：亨利·龐加萊</a>
+          </li>
+          <li>
+            <a href="https://upload.wikimedia.org/wikipedia/commons/4/43/Perelman%2C_Grigori_%281966%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" target="_blank" rel="noopener noreferrer">圖 4：格里戈里·佩雷爾曼</a>
+          </li>
+          <li>
+            <a href="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Georg_Cantor_%28Portr%C3%A4t%29.jpg/500px-Georg_Cantor_%28Portr%C3%A4t%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" target="_blank" rel="noopener noreferrer">圖 5：格奧爾格·康托爾</a>
+          </li>
+          <li>
+            <a href="https://zh.wikipedia.org/wiki/File:Evariste_galois.jpg" target="_blank" rel="noopener noreferrer">圖 6：埃瓦里斯特·伽羅瓦</a>
+          </li>
+          <li>
+            <a href="https://en.wikipedia.org/wiki/File:Niels_Henrik_Abel.jpg" target="_blank" rel="noopener noreferrer">圖 7：尼爾斯·阿貝爾</a>
+          </li>
+          <li>
+            圖 8：橢圓函數的基本平行四邊形，由 Gemini Nano Banana 生成
+          </li>
+        </ol>
+
+      </section>
+      
+    </div>
+
+    <div class="article-end">
+      完
+    </div>
+    <section class="article-comments" aria-label="留言">
+      <h2>留言</h2>
+      <div class="giscus"></div>
+      <script src="https://giscus.app/client.js"
+              data-repo="zhengwaihongben/zhengwaihongben.github.io"
+              data-repo-id="R_kgDOSQhKVg"
+              data-category="Announcements"
+              data-category-id="DIC_kwDOSQhKVs4DNO-T"
+              data-mapping="pathname"
+              data-strict="0"
+              data-reactions-enabled="1"
+              data-emit-metadata="0"
+              data-input-position="bottom"
+              data-lang="zh-TW"
+              data-theme="https://zhengwaihongben.github.io/giscus-theme.css"
+              crossorigin="anonymous"
+              async>
+      </script>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 藻思錄—鄭偉航</span>
+    <a href="blog_index_zh.html">← 條目列表</a>
+  </footer>
+</body>
+</html>
